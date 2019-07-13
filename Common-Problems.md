@@ -1,6 +1,6 @@
 This is a list of common problems.
 
-* Pidgin says "restoring session timed out", but my phone is switched on.  
+* Pidgin says "restore session connection timed out", but my phone is switched on.  
 On your phone, bring the WhatsApp app to front.
 
 * "Media message download failed" over and over again.  
