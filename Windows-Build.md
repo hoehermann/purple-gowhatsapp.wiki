@@ -1,0 +1,1 @@
+Newest Windows build I know of is found here: https://github.com/hoehermann/purple-gowhatsapp/pull/31#issuecomment-557778900
