@@ -1,1 +1,1 @@
-Newest Windows build I know of is found here: https://github.com/EionRobb/purple-gowhatsapp/issues/4#issuecomment-610829146
+Newest Windows build I know of is found here: https://github.com/hoehermann/purple-gowhatsapp/issues/50#issuecomment-617638174
